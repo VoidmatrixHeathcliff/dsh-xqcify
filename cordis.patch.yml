@@ -1,0 +1,8 @@
+# dsh-xqcify bundle patch for DeepSeek Harness
+# Mounts both the Host service (SSE routes + /xqc command) and the Web Client UI controls.
+- insert:
+    - id: dsh-xqcify
+      name: dsh-xqcify
+      config:
+        maxOutputTokens: 2048
+        timeoutMs: 45000
